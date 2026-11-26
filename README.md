@@ -1,42 +1,48 @@
-# ¡Hola! Soy Marcos Lozano Marín 👋
+# Hola, soy Marcos Lozano Marín 👋
 
-**Estudiante de Grado Superior en Marketing y Publicidad | Creación Web & Automatización con IA**
+Estoy cursando el **Grado Superior en Marketing y Publicidad** y tengo experiencia previa en atención al cliente y venta comercial. Me interesa especialmente la parte digital: crear páginas web sencillas, cuidar las redes sociales de una marca y usar herramientas de inteligencia artificial para trabajar de forma más ágil.
 
-Combino formación en **marketing y comunicación digital** con experiencia comercial real en ventas, gestión de redes sociales, diseño de páginas web y **automatización de procesos con Inteligencia Artificial**.
-
-👉 **[Ver mi Portfolio Web en vivo](https://Marcado22.github.io)**
+👉 **[Ver mi web personal](https://marcado22.github.io/)**
 
 ---
 
-### 🚀 Qué puedo aportar a tu equipo (Prácticas FCT)
+### Lo que sé hacer y en lo que puedo ayudar (Prácticas FCT)
 
-- 🌐 **Creación Web:** Desarrollo de *landing pages* y webs en HTML/CSS orientadas a producto, marca y conversión.
-- 🤖 **IA y Automatización:** Diseño de flujos con Inteligencia Artificial para agilizar la creación de contenido, copies y tareas de marketing.
-- 📱 **Redes Sociales y Comunidad:** Planificación de contenido, dinamización digital y comunicación adaptada a nuevas audiencias (deporte, gaming y esports).
-- 💼 **Perfil Comercial y Visión de Cliente:** Experiencia en venta consultiva (*Seguros Ocaso*, *Konecta - Legálitas*) y atención internacional (*Erasmus+ en Italia*).
+- **Diseño y creación web:** Maquetación de páginas y landing pages en HTML y CSS, limpias, rápidas y adaptadas a móvil.
+- **Redes sociales y contenido:** Planificación de publicaciones, redacción de textos cercanos y seguimiento de comunidad (con especial interés en deporte, gaming y esports).
+- **Uso práctico de IA:** Apoyo con herramientas de inteligencia artificial para redactar borradores, organizar ideas y automatizar tareas repetitivas del día a día.
+- **Trato con el cliente y ventas:** Experiencia real hablando con clientes y cerrando ventas en **Seguros Ocaso** y **Konecta (Legálitas)**, además de atención presencial en **Tienda N1 (Linares)** y prácticas **Erasmus+ en Puglisi Sport (Italia)**.
 
 ---
 
-### 🛠️ Áreas y Herramientas
+### Áreas y herramientas
 
 ![Marketing Digital](https://img.shields.io/badge/Marketing_Digital-0f172a?style=for-the-badge)
 ![Redes Sociales](https://img.shields.io/badge/Redes_Sociales-0284c7?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Automatización IA](https://img.shields.io/badge/Automatizaci%C3%B3n_IA-38bdf8?style=for-the-badge&logoColor=black)
+![Automatización IA](https://img.shields.io/badge/Automatizaci%C3%B3n_IA-38bdf8?style=for-the-badge)
 
 ---
 
-### 📌 Proyectos Destacados
+### Portfolio
 
-1. **[Portfolio Web Personal](https://Marcado22.github.io)** — Hub central con mis trabajos de diseño web y casos de automatización con IA.
-2. **[Proyecto Web 1 — Pon aquí el nombre]** — *Landing page* enfocada a [explica en 5 palabras].
-3. **[Automatización con IA — Pon aquí el nombre]** — Flujo automatizado para [explica en 5 palabras].
+Por ahora reúno mi perfil y mis datos de contacto en mi página web personal, mientras voy preparando nuevos proyectos para ir sumándolos aquí:
+
+- **[Web personal — Marcos Lozano](https://marcado22.github.io/)** — Página de presentación hecha en HTML y CSS y alojada en GitHub Pages ([ver repositorio](https://github.com/Marcado22/Marcado22.github.io)).
 
 ---
 
-### 📫 Contacto
+### Sobre mí
 
-- 📧 **Email:** `marcos300137@gmail.com`
-- 📞 **Teléfono:** `+34 685 14 32 71`
-- 📍 **Ubicación:** Jaén / Linares *(Disponibilidad de movilidad para prácticas)*
+- Participante en el programa **PeñIA LAB**, aplicando herramientas de IA a ideas y proyectos reales.
+- Monitor de escuela deportiva de **Jugger** y representante de la **Federación Jiennense de Jugger** (2024–2025).
+- Técnico en Actividades Comerciales y Marketing, actualmente finalizando el **Grado Superior en Marketing y Publicidad**.
+
+---
+
+### Contacto
+
+- **Email:** marcos300137@gmail.com
+- **Teléfono:** +34 685 14 32 71
+- **Ubicación:** Jaén / Linares (con disponibilidad para moverme por prácticas)
